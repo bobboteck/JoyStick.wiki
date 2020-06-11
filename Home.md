@@ -9,7 +9,7 @@ Developed for Web Remote Control of Robot, the JoyStick can be used for all othe
 
 > Note that code not use JQuery but only pure JavaScript.
 
-**Actual release version is 1.1.5**. The complete history of project is avaliable in the [Releases page](https://github.com/bobboteck/JoyStick/releases).
+**Actual release version is 1.1.6**. The complete history of project is avaliable in the [Releases page](https://github.com/bobboteck/JoyStick/releases).
 
 In the Wiki you can find the following information:
 
